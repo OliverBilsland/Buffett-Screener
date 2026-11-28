@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-21T07:56:33+00:00",
-  "companies": 2650,
+  "generated_at": "2026-11-28T08:22:27+00:00",
+  "companies": 2640,
   "universe": "full",
-  "universe_size": 3990,
+  "universe_size": 3988,
   "cap_band": [
     300000000.0,
     20000000000.0
   ],
   "source_mix": {
-    "edgar+exchange": 2607,
+    "edgar+exchange": 2597,
     "edgar+stooq": 43
   },
   "market_inputs": {
     "forward_pe": 21.1,
-    "cape": 36.44,
+    "cape": null,
     "buffett_indicator_gnp": null,
-    "buffett_indicator_gdp": 208.9,
-    "treasury_10y": 5.04,
+    "buffett_indicator_gdp": 220.53,
+    "treasury_10y": 4.85,
     "tbill_3m": 4.16,
-    "sp500_drawdown": 11.62
+    "sp500_drawdown": 6.67
   },
   "market_regime": "PLAYING_WITH_FIRE",
   "screener_version": "v15"
